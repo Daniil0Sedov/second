@@ -1,0 +1,14 @@
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.AssemblyInfoInputs.cache
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.AssemblyInfo.cs
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.csproj.CoreCompileInputs.cache
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\bin\Debug\net10.0\TokyoCityApp.exe
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\bin\Debug\net10.0\TokyoCityApp.deps.json
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\bin\Debug\net10.0\TokyoCityApp.runtimeconfig.json
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\bin\Debug\net10.0\TokyoCityApp.dll
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\bin\Debug\net10.0\TokyoCityApp.pdb
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.dll
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\refint\TokyoCityApp.dll
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.pdb
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\TokyoCityApp.genruntimeconfig.cache
+C:\Users\danii\source\repos\TokyoCityApp\TokyoCityApp\obj\Debug\net10.0\ref\TokyoCityApp.dll

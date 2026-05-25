@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|c:\\users\\danii\\source\\repos\\tokyocityapp\\tokyocityapp\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|solutionrelative:tokyocityapp\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|c:\\users\\danii\\source\\repos\\tokyocityapp\\tokyocityapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|solutionrelative:tokyocityapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|c:\\users\\danii\\source\\repos\\tokyocityapp\\tokyocityapp\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|solutionrelative:tokyocityapp\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|c:\\users\\danii\\source\\repos\\tokyocityapp\\tokyocityapp\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|solutionrelative:tokyocityapp\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|c:\\users\\danii\\source\\repos\\tokyocityapp\\tokyocityapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F3CFDCD-2827-942A-445D-D10FB37205AD}|TokyoCityApp\\TokyoCityApp.csproj|solutionrelative:tokyocityapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Order.cs",
+              "RelativeDocumentMoniker": "TokyoCityApp\\Order.cs",
+              "ToolTip": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Order.cs",
+              "RelativeToolTip": "TokyoCityApp\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:27:19.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Category.cs",
+              "RelativeDocumentMoniker": "TokyoCityApp\\Category.cs",
+              "ToolTip": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Category.cs",
+              "RelativeToolTip": "TokyoCityApp\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:27:12.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Program.cs",
+              "RelativeDocumentMoniker": "TokyoCityApp\\Program.cs",
+              "ToolTip": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Program.cs",
+              "RelativeToolTip": "TokyoCityApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T12:40:07.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dish.cs",
+              "DocumentMoniker": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Dish.cs",
+              "RelativeDocumentMoniker": "TokyoCityApp\\Dish.cs",
+              "ToolTip": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\Dish.cs",
+              "RelativeToolTip": "TokyoCityApp\\Dish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:27:15.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RestaurantService.cs",
+              "DocumentMoniker": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\RestaurantService.cs",
+              "RelativeDocumentMoniker": "TokyoCityApp\\RestaurantService.cs",
+              "ToolTip": "C:\\Users\\danii\\source\\repos\\TokyoCityApp\\TokyoCityApp\\RestaurantService.cs",
+              "RelativeToolTip": "TokyoCityApp\\RestaurantService.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwNIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T12:42:25.747Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
